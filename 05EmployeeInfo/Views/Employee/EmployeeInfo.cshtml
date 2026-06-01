@@ -1,0 +1,32 @@
+﻿@model Employee
+@{
+    ViewData["Title"] = "Employee Info";
+}
+
+<form class="card shadow mt-3 p-4 col-md-6 mx-auto">
+    <h2 class="text-primary text-center">Employee Information</h2>
+    <table class="table table-bordered table-striped text-center">
+        <thead class ="table-dark">
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>@ViewBag.Employee1.employeeID</td>
+                <td>@ViewBag.Employee1.employeeName</td>
+                <td>@ViewBag.Employee1.employeeDepartment</td>
+                <td>@ViewBag.Employee1.employeeSalary</td>
+            </tr>
+            <tr>
+                <td>@ViewBag.Employee2.employeeID</td>
+                <td>@ViewBag.Employee2.employeeName</td>
+                <td>@ViewBag.Employee2.employeeDepartment</td>
+                <td>@ViewBag.Employee2.employeeSalary</td>
+            </tr>
+        </tbody>
+    </table>
+</form>
